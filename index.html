@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ember & Sage — уютный ресторан. Посмотрите меню, цены, отзывы гостей и найдите нас на карте.">
+  <meta name="keywords" content="ресторан, меню, кафе, блюда, отзывы, Ember and Sage">
+  <meta name="author" content="Ember & Sage">
+  <title>Ember &amp; Sage — ресторан и меню</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Главная навигация">
+      <a class="logo" href="#top">Ember <span>&amp;</span> Sage</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#menu">Меню</a></li>
+        <li><a href="#reviews">Отзывы</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+      <a class="nav-button" href="#menu">Посмотреть меню</a>
+    </nav>
+
+    <div class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">ВКУС, КОТОРЫЙ ОБЪЕДИНЯЕТ</p>
+        <h1>Хорошая еда.<br><em>Тёплая атмосфера.</em></h1>
+        <p class="hero-description">Место, где знакомые вкусы встречаются с новыми впечатлениями. Заходите на обед, ужин или чашку любимого кофе.</p>
+        <a class="button button-light" href="#menu">Изучить меню </a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Аппетитное блюдо на столе"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="about section container" id="about">
+      <div>
+        <p class="eyebrow">НАША ФИЛОСОФИЯ</p>
+        <h2>Просто. Свежо. <em>С душой.</em></h2>
+      </div>
+      <p class="about-copy">В Ember &amp; Sage мы верим, что вкусный ужин - это не только еда, но и атмосфера. Мы готовим с заботой, выбираем понятные ингредиенты и рады каждому гостю.</p>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">ЧТО МЫ ГОТОВИМ</p>
+            <h2>Наше <em>меню</em></h2>
+          </div>
+          <p>Выберите то, что поднимет настроение сегодня.</p>
+        </div>
+
+        <label class="search-label" for="menuSearch">Поиск по меню</label>
+        <input class="search-input" type="search" id="menuSearch" placeholder="Например, паста или кофе...">
+
+        <div class="category-list" aria-label="Категории меню">
+          <button class="category active" data-category="all">Все блюда</button>
+          <button class="category" data-category="salads">Салаты</button>
+          <button class="category" data-category="hot">Горячее</button>
+          <button class="category" data-category="pizza">Пицца и паста</button>
+          <button class="category" data-category="desserts">Десерты</button>
+          <button class="category" data-category="drinks">Напитки</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="dish-card" data-category="salads" data-name="Греческий салат">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=700&q=80" alt="Свежий овощной салат" loading="lazy">
+            <div class="dish-info"><div><h3>Греческий салат</h3><p>Овощи, фета, оливки и зелень</p></div><strong>2 200 ₸</strong></div>
+          </article>
+          <article class="dish-card" data-category="salads" data-name="Салат с авокадо">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Зелёный салат с овощами" loading="lazy">
+            <div class="dish-info"><div><h3>Салат с авокадо</h3><p>Авокадо, томаты, листья салата</p></div><strong>2 800 ₸</strong></div>
+          </article>
+          <article class="dish-card" data-category="hot" data-name="Стейк с овощами">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" alt="Стейк с гарниром" loading="lazy">
+            <div class="dish-info"><div><h3>Стейк с овощами</h3><p>Сочный стейк и сезонный гарнир</p></div><strong>11 000 ₸</strong></div>
+          </article>
+          <article class="dish-card" data-category="hot" data-name="Курица с картофелем">
+            <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=700&q=80" alt="Запечённая курица с гарниром" loading="lazy">
+            <div class="dish-info"><div><h3>Курица с картофелем</h3><p>Запечённая курица, травы и картофель</p></div><strong>4 500 ₸</strong></div>
+          </article>
+          <article class="dish-card" data-category="pizza" data-name="Пицца Маргарита">
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=700&q=80" alt="Пицца Маргарита" loading="lazy">
+            <div class="dish-info"><div><h3>Пицца Маргарита</h3><p>Томатный соус, моцарелла, базилик</p></div><strong>3 000 ₸</strong></div>
+          </article>
+          <article class="dish-card" data-category="pizza" data-name="Паста карбонара">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=80" alt="Паста с соусом" loading="lazy">
+            <div class="dish-info"><div><h3>Паста карбонара</h3><p>Паста, сливочный соус и сыр</p></div><strong>3 200 ₸</strong></div>
+          </article>
+          <article class="dish-card" data-category="pizza" data-name="Паста с томатами">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80" alt="Паста с томатами и зеленью" loading="lazy">
+            <div class="dish-info"><div><h3>Паста с томатами</h3><p>Томаты, чеснок и свежий базилик</p></div><strong>2 900 ₸</strong></div>
+          </article>
+          <article class="dish-card" data-category="desserts" data-name="Чизкейк">
+            <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=80" alt="Кусочек чизкейка" loading="lazy">
+            <div class="dish-info"><div><h3>Чизкейк</h3><p>Нежный сливочный десерт</p></div><strong>1 900 ₸</strong></div>
+          </article>
+          <article class="dish-card" data-category="desserts" data-name="Шоколадный брауни">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80" alt="Шоколадный десерт" loading="lazy">
+            <div class="dish-info"><div><h3>Шоколадный брауни</h3><p>Шоколадный пирог с насыщенным вкусом</p></div><strong>1 700 ₸</strong></div>
+          </article>
+          <article class="dish-card" data-category="drinks" data-name="Капучино">
+            <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=80" alt="Чашка капучино" loading="lazy">
+            <div class="dish-info"><div><h3>Капучино</h3><p>Эспрессо и нежная молочная пена</p></div><strong>1 200 ₸</strong></div>
+          </article>
+          <article class="dish-card" data-category="drinks" data-name="Лимонад">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=80" alt="Освежающий напиток" loading="lazy">
+            <div class="dish-info"><div><h3>Домашний лимонад</h3><p>Лимон, мята и прохладная вода</p></div><strong>1 500 ₸</strong></div>
+          </article>
+          <article class="dish-card" data-category="drinks" data-name="Чай">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80" alt="Чашка чая" loading="lazy">
+            <div class="dish-info"><div><h3>Ароматный чай</h3><p>Чёрный или зелёный на выбор</p></div><strong>900 ₸</strong></div>
+          </article>
+        </div>
+        <p class="empty-message" id="emptyMessage" hidden>Ничего не найдено. Попробуйте изменить запрос.</p>
+      </div>
+    </section>
+
+    <section class="reviews-section section container" id="reviews">
+      <div class="section-heading">
+        <div><p class="eyebrow">ВАШЕ МНЕНИЕ ВАЖНО</p><h2>Отзывы <em>гостей</em></h2></div>
+        <p>Поделитесь впечатлением о посещении.</p>
+      </div>
+      <div class="reviews-layout">
+        <div class="review-note">
+          <span class="quote-mark">“</span>
+          <h3>Спасибо, что выбираете нас!</h3>
+          <p>Ваши отзывы помогают нам становиться лучше. Оставьте своё мнение в форме рядом.</p>
+        </div>
+        <form class="review-form" id="reviewForm">
+          <label for="guestName">Ваше имя *</label>
+          <input type="text" id="guestName" name="guestName" placeholder="Как к вам обращаться?" required maxlength="40">
+          <label for="guestReview">Ваш отзыв *</label>
+          <textarea id="guestReview" name="guestReview" rows="4" placeholder="Расскажите о впечатлениях..." required maxlength="400"></textarea>
+          <label for="guestRating">Оценка</label>
+          <select id="guestRating" name="guestRating">
+            <option value="5">★★★★★ - Отлично</option>
+            <option value="4">★★★★ - Хорошо</option>
+            <option value="3">★★★ - Нормально</option>
+            <option value="2">★★ - Есть замечания</option>
+            <option value="1">★ - Плохо</option>
+          </select>
+          <button class="button button-dark" type="submit">Отправить отзыв</button>
+          <p class="form-message" id="formMessage" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="review-list" id="reviewList" aria-live="polite"></div>
+    </section>
+
+    <section class="contact-section section" id="contacts">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">БУДЕМ РАДЫ ВАС ВИДЕТЬ</p>
+          <h2>Найдите <em>нас</em></h2>
+          <p class="contact-intro">Приходите в гости - для хорошей еды всегда найдётся повод.</p>
+          <div class="contact-item"><span>АДРЕС</span><p>ул. Толстого 50</p></div>
+          <div class="contact-item"><span>ТЕЛЕФОН</span><p>+7 (771) 452-36-41</p></div>
+          <div class="contact-item"><span>ВРЕМЯ РАБОТЫ</span><p>Ежедневно, 10:00-23:00</p></div>
+          <a class="button button-light" href="https://maps.app.goo.gl/u9XjhZ2QuspnpvLM6" target="_blank" rel="noopener noreferrer">Открыть карту</a>
+        </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Ember &amp; Sage. Все права защищены.</p>
+  </footer>
+</body>
+</html>
