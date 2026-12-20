@@ -124,7 +124,7 @@ h2 em, h1 em {
 
 .hero-image {
   height: 370px;
-  border-radius: 45% 45% 8px 8px;
+  border-radius: 0;
   background-image: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=80");
   background-size: cover;
   background-position: center;
